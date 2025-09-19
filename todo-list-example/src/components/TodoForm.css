@@ -1,0 +1,12 @@
+.task-form-wrap {
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+    width: 700px;
+    margin: 5px;
+    padding: 20px;
+}
+
+#outlined-basic {
+    width: 545px;
+}
